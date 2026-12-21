@@ -753,3 +753,80 @@ function mediaSrc(url) {
         });
     });
 })();
+/* ═════════════════════════════════════════════════════════════
+   Build Your Production page: live estimate & form autofill
+   ═════════════════════════════════════════════════════════════ */
+(function () {
+    'use strict';
+    var builder = document.getElementById('builder');
+    if (!builder) return;
+
+    var inputs = Array.prototype.slice.call(builder.querySelectorAll('input[type="radio"], input[type="checkbox"]'));
+    var totalEl = document.getElementById('buildTotal');
+    var listEl = document.getElementById('buildList');
+    var sendBtn = document.getElementById('sendToForm');
+    var msgField = document.getElementById('f-msg');
+
+    function getLang() {
+        var l = document.documentElement.getAttribute('lang');
+        return (l === 'he' || l === 'ru') ? l : 'en';
+    }
+
+    function update() {
+        var lang = getLang();
+        var sum = 0, hasPlus = false, hasCustom = false, lines = [];
+        listEl.innerHTML = '';
+
+        inputs.forEach(function (inp) {
+            if (!inp.checked) return;
+            var price = parseInt(inp.value, 10) || 0;
+            var label = inp.getAttribute('data-label-' + lang) || inp.getAttribute('data-label-en');
+            var custom = inp.hasAttribute('data-custom');
+            var plus = inp.hasAttribute('data-plus');
+            sum += price;
+            if (plus) hasPlus = true;
+            if (custom) hasCustom = true;
+
+            var li = document.createElement('li');
+            var nameSpan = document.createElement('span');
+            nameSpan.textContent = label;
+            var priceSpan = document.createElement('span');
+            priceSpan.setAttribute('dir', 'ltr');
+            priceSpan.textContent = custom ? (lang === 'he' ? 'בהתאמה' : lang === 'ru' ? 'По запросу' : 'Custom') : '₪' + price.toLocaleString() + (plus ? '+' : '');
+            li.appendChild(nameSpan);
+            li.appendChild(priceSpan);
+            listEl.appendChild(li);
+            lines.push('- ' + label + ' (' + priceSpan.textContent + ')');
+        });
+
+        if (!lines.length) {
+            var empty = document.createElement('li');
+            empty.className = 'summary-empty';
+            empty.textContent = lang === 'he' ? 'בחרו פריטים כדי להרכיב את החבילה שלכם.' : lang === 'ru' ? 'Выберите позиции, чтобы собрать пакет.' : 'Select items to build your package.';
+            listEl.appendChild(empty);
+        }
+
+        totalEl.textContent = '₪' + sum.toLocaleString() + ((hasPlus || hasCustom) && sum > 0 ? '+' : '');
+        return { lines: lines, total: totalEl.textContent };
+    }
+
+    inputs.forEach(function (inp) { inp.addEventListener('change', update); });
+
+    if (sendBtn && msgField) {
+        sendBtn.addEventListener('click', function () {
+            var lang = getLang();
+            var data = update();
+            var header = lang === 'he' ? 'שלום, הרכבתי את ההפקה הבאה:' : lang === 'ru' ? 'Здравствуйте, я собрал следующий продакшн:' : 'Hi, I built the following production package:';
+            var totalLbl = lang === 'he' ? 'סה״כ משוער (ללא מע״מ): ' : lang === 'ru' ? 'Итого ориентировочно (без НДС): ' : 'Estimated total (excl. VAT): ';
+            msgField.value = header + '\n' + (data.lines.length ? data.lines.join('\n') : '-') + '\n\n' + totalLbl + data.total + '\n\n';
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(function () { msgField.focus(); }, 400);
+        });
+    }
+
+    var prevLang = window.changeLanguage;
+    if (typeof prevLang === 'function') {
+        window.changeLanguage = function (l) { prevLang(l); update(); };
+    }
+    update();
+})();

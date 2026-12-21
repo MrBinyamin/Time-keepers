@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build Your Production | Timekeepers</title>
+<meta name="description" content="Build your custom video and photo production package line by line and send your order directly to Timekeepers Production.">
+<meta name="theme-color" content="#08090a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308090a'/%3E%3Cpath transform='translate(17 8) scale(.47)' fill='%23f4f2ee' fill-rule='evenodd' d='M4 5Q32-3 60 5V100L32 85 4 100ZM10 14h9v10h-9zM45 14h9v10h-9zM10 33h9v10h-9zM45 33h9v10h-9zM10 52h9v10h-9zM45 52h9v10h-9zM10 71h9v10h-9zM45 71h9v10h-9z'/%3E%3C/svg%3E">
+<script>document.documentElement.className += ' js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Rubik:wght@400;500;700&family=Syne:wght@700;800&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<a class="skip lang" href="#main" data-en="Skip to content" data-he="דילוג לתוכן" data-ru="Перейти к содержанию">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="rail" aria-hidden="true"><div class="rail-fill" id="railFill"></div></div>
+
+<nav class="nav" id="nav">
+    <a class="logo" href="index.html" aria-label="Timekeepers Production">TI<svg class="mark" viewBox="0 0 64 100" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M4 5Q32-3 60 5V100L32 85 4 100ZM10 14h9v10h-9zM45 14h9v10h-9zM10 33h9v10h-9zM45 33h9v10h-9zM10 52h9v10h-9zM45 52h9v10h-9zM10 71h9v10h-9zM45 71h9v10h-9z"/></svg>EKEEPERS</a>
+
+    <button class="nav-toggle lang-aria" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks"
+            data-en="Menu" data-he="תפריט" data-ru="Меню" aria-label="Menu">
+        <span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+        <a href="index.html" class="lang" data-en="Home" data-he="בית" data-ru="Главная">Home</a>
+        <a href="works.html" class="lang" data-en="Work" data-he="עבודות" data-ru="Работы">Work</a>
+        <a href="packages.html" class="lang" data-en="Packages" data-he="חבילות" data-ru="Пакеты">Packages</a>
+        <a href="weddings.html" class="lang" data-en="Weddings" data-he="חתונות" data-ru="Свадьбы">Weddings</a>
+        <a href="build.html" class="lang" data-en="Build" data-he="בניית הפקה" data-ru="Конструктор">Build</a>
+        <a href="#contact" class="lang" data-en="Contact" data-he="צור קשר" data-ru="Контакты">Contact</a>
+        <select class="lang-switch lang-aria" id="langSwitch" onchange="changeLanguage(this.value)"
+                data-en="Language" data-he="שפה" data-ru="Язык" aria-label="Language">
+            <option value="en">English</option>
+            <option value="he">עברית</option>
+            <option value="ru">Русский</option>
+        </select>
+    </div>
+</nav>
+
+<main id="main">
+<section class="band band--page" id="builder">
+    <div class="wrap">
+        <div class="head" data-reveal>
+            <h1 class="lang" data-split data-en="Build Your Production" data-he="בנו את ההפקה שלכם" data-ru="Соберите свой продакшн">Build Your Production</h1>
+            <p class="lede fade lang" style="--lag:160ms"
+               data-en="Pick your shoot time, add the crew and post-production you need, and send us your custom package in one click."
+               data-he="בחרו את זמן הצילום, הוסיפו צוות, ציוד ופוסט פרודקשן לפי הצורך, ושלחו לנו את ההזמנה בקליק אחד."
+               data-ru="Выберите время съёмки, добавьте нужную команду и постпродакшн, и отправьте нам ваш индивидуальный пакет в один клик.">Pick your shoot time, add the crew and post-production you need, and send us your custom package in one click.</p>
+        </div>
+
+        <div class="builder-layout" data-reveal>
+            <div class="builder-options fade" style="--i:0">
+                <!-- 01 Video Production (בחירה אחת) -->
+                <div class="ledger-group">
+                    <h3><span class="ledger-num">01</span><span class="lang" data-en="Video Production" data-he="הפקת וידאו" data-ru="Видеопродакшн">Video Production</span></h3>
+                    <label class="pick-line">
+                        <input type="radio" name="shoot_time" value="1200" data-label-en="Production / Up to 3 Hours" data-label-he="הפקה / עד 3 שעות" data-label-ru="Съёмка / до 3 часов">
+                        <span class="rate-label lang" data-en="Production / Up to 3 Hours" data-he="הפקה / עד 3 שעות" data-ru="Съёмка / до 3 часов">Production / Up to 3 Hours</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪1,200</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="radio" name="shoot_time" value="2000" data-label-en="Half Day / Up to 6 Hours" data-label-he="חצי יום / עד 6 שעות" data-label-ru="Полдня / до 6 часов">
+                        <span class="rate-label lang" data-en="Half Day / Up to 6 Hours" data-he="חצי יום / עד 6 שעות" data-ru="Полдня / до 6 часов">Half Day / Up to 6 Hours</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪2,000</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="radio" name="shoot_time" value="3500" data-label-en="Full Day / Up to 10 Hours" data-label-he="יום מלא / עד 10 שעות" data-label-ru="Полный день / до 10 часов">
+                        <span class="rate-label lang" data-en="Full Day / Up to 10 Hours" data-he="יום מלא / עד 10 שעות" data-ru="Полный день / до 10 часов">Full Day / Up to 10 Hours</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪3,500</span>
+                    </label>
+                </div>
+
+                <!-- 02 Crew & Equipment -->
+                <div class="ledger-group">
+                    <h3><span class="ledger-num">02</span><span class="lang" data-en="Crew &amp; Equipment" data-he="צוות וציוד" data-ru="Команда и оборудование">Crew &amp; Equipment</span></h3>
+                    <label class="pick-line">
+                        <input type="checkbox" value="900" data-plus="1" data-label-en="Additional Camera Operator" data-label-he="צלם וידאו נוסף" data-label-ru="Дополнительный оператор">
+                        <span class="rate-label lang" data-en="Additional Camera Operator" data-he="צלם וידאו נוסף" data-ru="Дополнительный оператор">Additional Camera Operator</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪900+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="300" data-plus="1" data-label-en="Additional Static Camera" data-label-he="מצלמה סטטית נוספת" data-label-ru="Дополнительная статичная камера">
+                        <span class="rate-label lang" data-en="Additional Static Camera" data-he="מצלמה סטטית נוספת" data-label-ru="Дополнительная статичная камера">Additional Static Camera</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪300+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="700" data-plus="1" data-label-en="Photographer / On Set — Up to 3 Hours" data-label-he="צלם סטילס בסט / עד 3 שעות" data-label-ru="Фотограф на площадке / до 3 часов">
+                        <span class="rate-label lang" data-en="Photographer / On Set — Up to 3 Hours" data-he="צלם סטילס בסט / עד 3 שעות" data-label-ru="Фотограф на площадке / до 3 часов">Photographer / On Set — Up to 3 Hours</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪700+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="50" data-plus="1" data-label-en="Edited Photo" data-label-he="תמונה ערוכה" data-label-ru="Обработанное фото">
+                        <span class="rate-label lang" data-en="Edited Photo" data-he="תמונה ערוכה" data-label-ru="Обработанное фото">Edited Photo</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪50+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="300" data-plus="1" data-label-en="Drone" data-label-he="רחפן" data-label-ru="Дрон">
+                        <span class="rate-label lang" data-en="Drone" data-he="רחפן" data-label-ru="Дрон">Drone</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪300+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="0" data-custom="1" data-label-en="Additional Equipment (Custom)" data-label-he="ציוד נוסף (בהתאמה אישית)" data-label-ru="Дополнительное оборудование (по запросу)">
+                        <span class="rate-label lang" data-en="Additional Equipment" data-he="ציוד נוסף" data-label-ru="Дополнительное оборудование">Additional Equipment</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price lang" data-en="Custom" data-he="בהתאמה" data-ru="По запросу">Custom</span>
+                    </label>
+                </div>
+
+                <!-- 03 Post Production -->
+                <div class="ledger-group">
+                    <h3><span class="ledger-num">03</span><span class="lang" data-en="Post Production" data-he="פוסט פרודקשן" data-ru="Постпродакшн">Post Production</span></h3>
+                    <label class="pick-line">
+                        <input type="checkbox" value="350" data-plus="1" data-label-en="Reel / Up to 60 sec." data-label-he="ריל / עד 60 שניות" data-label-ru="Reels / до 60 сек.">
+                        <span class="rate-label lang" data-en="Reel / Up to 60 sec." data-he="ריל / עד 60 שניות" data-ru="Reels / до 60 сек.">Reel / Up to 60 sec.</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪350+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="500" data-plus="1" data-label-en="Advanced Reel" data-label-he="ריל מתקדם" data-label-ru="Продвинутый Reels">
+                        <span class="rate-label lang" data-en="Advanced Reel" data-he="ריל מתקדם" data-label-ru="Продвинутый Reels">Advanced Reel</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪500+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="800" data-plus="1" data-label-en="Long-form / Interview" data-label-he="סרטון ארוך / ראיון" data-label-ru="Длинное видео / интервью">
+                        <span class="rate-label lang" data-en="Long-form / Interview" data-he="סרטון ארוך / ראיון" data-label-ru="Длинное видео / интервью">Long-form / Interview</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪800+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="300" data-plus="1" data-label-en="Color Grading" data-label-he="גריידינג צבע" data-label-ru="Цветокоррекция">
+                        <span class="rate-label lang" data-en="Color Grading" data-he="גריידינג צבע" data-label-ru="Цветокоррекция">Color Grading</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪300+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="400" data-plus="1" data-label-en="Motion Graphics" data-label-he="מושן גרפיקס" data-label-ru="Моушн-графика">
+                        <span class="rate-label lang" data-en="Motion Graphics" data-he="מושן גרפיקס" data-label-ru="Моушн-графика">Motion Graphics</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪400+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="0" data-custom="1" data-label-en="AI / VFX (Custom)" data-label-he="AI / אפקטים (בהתאמה אישית)" data-label-ru="AI / VFX (по запросу)">
+                        <span class="rate-label lang" data-en="AI / VFX" data-he="AI / אפקטים" data-label-ru="AI / VFX">AI / VFX</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price lang" data-en="Custom" data-he="בהתאמה" data-ru="По запросу">Custom</span>
+                    </label>
+                </div>
+
+                <!-- 04 Creative -->
+                <div class="ledger-group">
+                    <h3><span class="ledger-num">04</span><span class="lang" data-en="Creative" data-he="קריאייטיב" data-ru="Креатив">Creative</span></h3>
+                    <label class="pick-line">
+                        <input type="checkbox" value="500" data-plus="1" data-label-en="Concept Development" data-label-he="פיתוח קונספט" data-label-ru="Разработка концепции">
+                        <span class="rate-label lang" data-en="Concept Development" data-he="פיתוח קונספט" data-label-ru="Разработка концепции">Concept Development</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪500+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="500" data-plus="1" data-label-en="Script Writing" data-label-he="כתיבת תסריט" data-label-ru="Написание сценария">
+                        <span class="rate-label lang" data-en="Script Writing" data-he="כתיבת תסריט" data-label-ru="Написание сценария">Script Writing</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price">₪500+</span>
+                    </label>
+                    <label class="pick-line">
+                        <input type="checkbox" value="0" data-custom="1" data-label-en="Voice Over (Custom)" data-label-he="קריינות (בהתאמה אישית)" data-label-ru="Закадровый голос (по запросу)">
+                        <span class="rate-label lang" data-en="Voice Over" data-he="קריינות" data-label-ru="Закадровый голос">Voice Over</span>
+                        <i class="leader" aria-hidden="true"></i>
+                        <span class="rate-price lang" data-en="Custom" data-he="בהתאמה" data-ru="По запросу">Custom</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- סיכום הזמנה ושליחה למייל -->
+            <aside class="builder-summary fade" style="--i:1">
+                <div class="summary-head">
+                    <span class="ledger-num lang" data-en="ESTIMATE" data-he="הערכה" data-ru="РАСЧЁТ">ESTIMATE</span>
+                    <div class="summary-total" id="buildTotal">₪0</div>
+                </div>
+                <ul class="summary-list" id="buildList">
+                    <li class="summary-empty lang" data-en="Select items to build your package." data-he="בחרו פריטים כדי להרכיב את החבילה שלכם." data-ru="Выберите позиции, чтобы собрать пакет.">Select items to build your package.</li>
+                </ul>
+                <button type="button" class="btn btn-solid summary-btn lang" id="sendToForm"
+                        data-en="Continue to Send Order" data-he="המשך לשליחת הזמנה" data-ru="Перейти к отправке заказа">Continue to Send Order</button>
+                <p class="summary-note lang" data-en="Prices exclude VAT. Clicking the button fills the order form below automatically."
+                   data-he="המחירים אינם כוללים מע״מ. לחיצה על הכפתור תמלא את טופס ההזמנה למטה באופן אוטומטי."
+                   data-ru="Цены без НДС. Кнопка автоматически заполнит форму заказа ниже.">Prices exclude VAT. Clicking the button fills the order form below automatically.</p>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<section class="band sec--light" id="contact">
+    <div class="wrap" data-reveal>
+        <h2 class="closing-head lang" data-split data-en="Send Your Order" data-he="שליחת ההזמנה" data-ru="Отправить заказ">Send Your Order</h2>
+        <div class="closing-grid">
+            <div class="contact-info fade" style="--i:1;--lag:200ms">
+                <a href="tel:+972532219255" dir="ltr">+972 53 221 9255</a>
+                <a href="mailto:timekeepersproduction@gmail.com" dir="ltr">timekeepersproduction@gmail.com</a>
+                <a href="https://instagram.com/timekeepers_production" target="_blank" rel="noopener" dir="ltr">@timekeepers_production</a>
+            </div>
+            <form class="fade contact-form" style="--i:2;--lag:200ms" action="https://formspree.io/f/mrpkyooq" method="POST">
+                <input type="hidden" name="_subject" value="New Custom Production Order — Timekeepers">
+                <div hidden><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+                <div class="field">
+                    <label class="vh lang" for="f-name" data-en="Your Name" data-he="השם שלך" data-ru="Ваше имя">Your Name</label>
+                    <input id="f-name" type="text" name="name" required placeholder="Your Name" class="lang-placeholder" data-en="Your Name" data-he="השם שלך" data-ru="Ваше имя">
+                </div>
+                <div class="field">
+                    <label class="vh lang" for="f-email" data-en="Your Email" data-he="האימייל שלך" data-ru="Ваш Email">Your Email</label>
+                    <input id="f-email" type="email" name="email" required placeholder="Your Email" class="lang-placeholder" data-en="Your Email" data-he="האימייל שלך" data-ru="Ваш Email">
+                </div>
+                <div class="field">
+                    <label class="vh lang" for="f-msg" data-en="Your selected package &amp; notes..." data-he="החבילה שבחרתם והערות..." data-ru="Выбранный пакет и комментарии...">Your selected package &amp; notes...</label>
+                    <textarea id="f-msg" name="message" rows="6" required placeholder="Your selected package &amp; notes..." class="lang-placeholder" data-en="Your selected package &amp; notes..." data-he="החבילה שבחרתם והערות..." data-ru="Выбранный пакет и комментарии..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-solid lang" data-en="Send Order" data-he="שליחת הזמנה" data-ru="Отправить заказ">Send Order</button>
+                <p class="form-status" role="status" aria-live="polite" hidden></p>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="band sec--light site-footer">
+    <div class="wrap">
+        <div class="footer-meta">
+            <p class="lang" data-en="Timekeepers Production / 2026 — Prices exclude VAT." data-he="Timekeepers Production / 2026 — המחירים אינם כוללים מע״מ." data-ru="Timekeepers Production / 2026 — цены указаны без НДС.">Timekeepers Production / 2026 — Prices exclude VAT.</p>
+        </div>
+    </div>
+    <div class="endmark" aria-hidden="true"><span>TI<svg class="mark" viewBox="0 0 64 100" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M4 5Q32-3 60 5V100L32 85 4 100ZM10 14h9v10h-9zM45 14h9v10h-9zM10 33h9v10h-9zM45 33h9v10h-9zM10 52h9v10h-9zM45 52h9v10h-9zM10 71h9v10h-9zM45 71h9v10h-9z"/></svg>EKEEPERS</span></div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
