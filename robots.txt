@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://timekeepers.onrender.com/sitemap.xml
