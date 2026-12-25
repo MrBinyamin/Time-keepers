@@ -1004,3 +1004,39 @@ form .btn { width: fit-content; margin-top: 0.5rem; }
     text-decoration: underline;
     text-underline-offset: 3px;
 }
+.contact-form .field-check,
+.field-check {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 0.65rem !important;
+    width: 100%;
+    margin: 0.75rem 0 1.25rem;
+    font-size: 0.88rem;
+    line-height: 1.4;
+    color: var(--muted);
+    cursor: pointer;
+    text-align: start;
+}
+
+.contact-form .field-check input[type="checkbox"],
+.field-check input[type="checkbox"] {
+    display: inline-block !important;
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px !important;
+    max-width: 18px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    flex: 0 0 18px !important;
+    accent-color: currentColor;
+}
+
+.contact-form .field-check span,
+.field-check span {
+    display: inline !important;
+    flex: 1 1 auto;
+    width: auto !important;
+}
