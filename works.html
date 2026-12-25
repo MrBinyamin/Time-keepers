@@ -588,10 +588,20 @@
                     <textarea id="f-msg" name="message" rows="4" required placeholder="Tell us about your project..." class="lang-placeholder" data-en="Tell us about your project..." data-he="ספרו לנו על הפרויקט שלכם..." data-ru="Расскажите о вашем проекте..."></textarea>
                 </div>
                 <button type="submit" class="btn btn-solid lang" data-en="Send Message" data-he="שליחת הודעה" data-ru="Отправить сообщение">Send Message</button>
-                <p class="lang" style="font-size: 0.78rem; color: var(--muted); margin-top: 0.75rem;"
-   data-en="By submitting this form, you agree to our Privacy Policy &amp; Terms."
-   data-he="בשליחת הטופס הנך מאשר/ת את מדיניות הפרטיות ותנאי השימוש."
-   data-ru="Отправляя форму, вы соглашаетесь с Политикой конфиденциальности и условиями использования.">By submitting this form, you agree to our <a href="legal.html" style="text-decoration: underline;">Privacy Policy &amp; Terms</a>.</p>
+                <label class="field-check" style="display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.85rem; color: var(--muted); margin: 0.5rem 0 1rem; cursor: pointer; line-height: 1.4;">
+                    <input type="checkbox" name="privacy_consent" value="accepted" required style="margin-top: 0.2rem; accent-color: currentColor;">
+                    <span>
+                        <span class="lang"
+                              data-en="I have read and agree to the "
+                              data-he="קראתי ואני מסכים/ה ל"
+                              data-ru="Я прочитал(а) и согласен(на) с ">I have read and agree to the </span>
+                        <a href="legal.html" target="_blank" rel="noopener" class="lang" style="text-decoration: underline; color: var(--text);"
+                           data-en="Privacy Policy &amp; Terms"
+                           data-he="מדיניות הפרטיות ותנאי השימוש"
+                           data-ru="Политикой конфиденциальности и условиями использования">Privacy Policy &amp; Terms</a>
+                    </span>
+                </label>
+                <button type="submit" class="btn btn-solid lang" data-en="Send Order" data-he="שליחת הזמנה" data-ru="Отправить заказ">Send Order</button>
                 <p class="form-status" role="status" aria-live="polite" hidden></p>
             </form>
         </div>
